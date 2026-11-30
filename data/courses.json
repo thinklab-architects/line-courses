@@ -1,12 +1,12 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-11-29T21:35:15Z\"",
+  "updatedAt": "\"2026-11-30T03:11:05Z\"",
   "total": 50,
   "courses": [
     {
       "title": "116學術委員會台中參訪活動(暫定)",
-      "date": "2027-02-26",
-      "deadline": "2027-02-26",
+      "date": "2027-03-12",
+      "deadline": "2027-03-12",
       "time": "全天",
       "links": [
         {
@@ -76,7 +76,7 @@
       "attachments": []
     },
     {
-      "title": "學術講座(暫定)",
+      "title": "建築物室內裝修實務操作課程(只限建築師報名)",
       "date": "2026-12-28",
       "deadline": "2026-12-28",
       "time": "下午2:00-5:00",
@@ -84,13 +84,22 @@
         {
           "label": "細節",
           "url": "https://www.kaa.org.tw/news_class_show.php?b=1316"
+        },
+        {
+          "label": "報名",
+          "url": "https://www.kaa.org.tw/course_apply.php?b=1316&t=course"
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1316&t=course",
       "page": 1,
       "credits": 20,
-      "attachments": []
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/ce0dcbfe11252c45b3bc4a319a83e730"
+        }
+      ]
     },
     {
       "title": "「機水電工程預算書圖審查及注意事項」鑑定實務講座",
