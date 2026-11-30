@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-11-30T03:11:05Z\"",
+  "updatedAt": "\"2026-11-30T14:58:38Z\"",
   "total": 50,
   "courses": [
     {
@@ -172,7 +172,12 @@
       "registrationUrl": null,
       "page": 1,
       "credits": 20,
-      "attachments": []
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1282/79b4bf191aaedd96cfffc32cf0b36ddd"
+        }
+      ]
     },
     {
       "title": "建築師職業心路歷程分享：從開業到公會服務",
