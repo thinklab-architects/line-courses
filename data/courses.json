@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-11-30T14:58:38Z\"",
+  "updatedAt": "\"2026-12-01T05:40:22Z\"",
   "total": 50,
   "courses": [
     {
@@ -21,7 +21,7 @@
       "attachments": []
     },
     {
-      "title": "學術講座 建築物防火避難安全性能驗證技術手冊簡要說明暨審查原則影響建築設計之實例分析",
+      "title": "學術講座-建築物防火避難安全性能驗證技術手冊簡要說明暨審查原則影響建築設計之實例分析",
       "date": "2027-01-11",
       "deadline": "2027-01-11",
       "time": "下午2:00-下午5:00",
@@ -29,16 +29,25 @@
         {
           "label": "細節",
           "url": "https://www.kaa.org.tw/news_class_show.php?b=1315"
+        },
+        {
+          "label": "報名",
+          "url": "https://www.kaa.org.tw/course_apply.php?b=1315&t=course"
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1315",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1315&t=course",
       "page": 1,
       "credits": 20,
-      "attachments": []
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1315/7715052ed1a598992c22017f396838e2"
+        }
+      ]
     },
     {
-      "title": "學術講座 未竟之城：從都市認識論到都市動力學——一位都市設計師的反思與實踐(暫定)",
+      "title": "學術講座-未竟之城：從都市認識論到都市動力學——一位都市設計師的反思與實踐(暫定)",
       "date": "2027-01-08",
       "deadline": "2027-01-08",
       "time": "下午2:00-下午5:00",
@@ -51,7 +60,7 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1313",
       "registrationUrl": null,
       "page": 1,
-      "credits": 0,
+      "credits": null,
       "attachments": []
     },
     {
@@ -76,7 +85,7 @@
       "attachments": []
     },
     {
-      "title": "建築物室內裝修實務操作課程(只限建築師報名)",
+      "title": "學術講座-建築物室內裝修實務操作課程(只限建築師報名)",
       "date": "2026-12-28",
       "deadline": "2026-12-28",
       "time": "下午2:00-5:00",
@@ -84,22 +93,13 @@
         {
           "label": "細節",
           "url": "https://www.kaa.org.tw/news_class_show.php?b=1316"
-        },
-        {
-          "label": "報名",
-          "url": "https://www.kaa.org.tw/course_apply.php?b=1316&t=course"
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
-      "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1316&t=course",
+      "registrationUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "page": 1,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/ce0dcbfe11252c45b3bc4a319a83e730"
-        }
-      ]
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "「機水電工程預算書圖審查及注意事項」鑑定實務講座",
@@ -115,13 +115,8 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1311",
       "registrationUrl": null,
       "page": 1,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1311/89b8c0062a2add830d5ce61847f154ab"
-        }
-      ]
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "115年度大東講堂「街頭塗鴉與藝術 」(本場無積分)",
@@ -137,7 +132,7 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1281",
       "registrationUrl": null,
       "page": 1,
-      "credits": 0,
+      "credits": null,
       "attachments": []
     },
     {
