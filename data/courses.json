@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-01T05:40:22Z\"",
+  "updatedAt": "\"2026-12-02T01:32:29Z\"",
   "total": 50,
   "courses": [
     {
@@ -60,7 +60,7 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1313",
       "registrationUrl": null,
       "page": 1,
-      "credits": null,
+      "credits": 0,
       "attachments": []
     },
     {
@@ -98,8 +98,13 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "registrationUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "page": 1,
-      "credits": null,
-      "attachments": []
+      "credits": 20,
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/db680e00b4460e13e217beb96ead1d1b"
+        }
+      ]
     },
     {
       "title": "「機水電工程預算書圖審查及注意事項」鑑定實務講座",
@@ -115,8 +120,13 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1311",
       "registrationUrl": null,
       "page": 1,
-      "credits": null,
-      "attachments": []
+      "credits": 20,
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1311/89b8c0062a2add830d5ce61847f154ab"
+        }
+      ]
     },
     {
       "title": "115年度大東講堂「街頭塗鴉與藝術 」(本場無積分)",
@@ -132,7 +142,7 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1281",
       "registrationUrl": null,
       "page": 1,
-      "credits": null,
+      "credits": 0,
       "attachments": []
     },
     {
