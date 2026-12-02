@@ -1,8 +1,25 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-02T01:32:29Z\"",
+  "updatedAt": "\"2026-12-02T23:59:35Z\"",
   "total": 50,
   "courses": [
+    {
+      "title": "學術講座(暫定)",
+      "date": "2027-03-22",
+      "deadline": "2027-03-22",
+      "time": "下午2:00-5:00",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1317"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1317",
+      "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
     {
       "title": "116學術委員會台中參訪活動(暫定)",
       "date": "2027-03-12",
@@ -201,7 +218,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1309",
       "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1309&t=course",
-      "page": 1,
+      "page": 2,
       "credits": 20,
       "attachments": [
         {
@@ -376,7 +393,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1277",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -546,7 +563,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1291",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -716,7 +733,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1265",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -868,23 +885,6 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1252",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "教育推廣「建築師一定要懂的自主都更：整合、分配與開發的關鍵能力」課程",
-      "date": "2026-05-14",
-      "deadline": "2026-05-14",
-      "time": "下午2：00~5：00(2點報到，2：20開課)",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1261"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1261",
       "registrationUrl": null,
       "page": 5,
       "credits": null,
