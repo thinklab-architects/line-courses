@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-04T00:54:25Z\"",
+  "updatedAt": "\"2026-12-04T13:30:15Z\"",
   "total": 50,
   "courses": [
     {
@@ -119,7 +119,7 @@
       "attachments": [
         {
           "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/db680e00b4460e13e217beb96ead1d1b"
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/0f49ef5e4f6a0ac92a2153855ffa4d4b"
         }
       ]
     },
@@ -210,14 +210,10 @@
         {
           "label": "細節",
           "url": "https://www.kaa.org.tw/news_class_show.php?b=1309"
-        },
-        {
-          "label": "報名",
-          "url": "https://www.kaa.org.tw/course_apply.php?b=1309&t=course"
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1309",
-      "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1309&t=course",
+      "registrationUrl": null,
       "page": 2,
       "credits": 20,
       "attachments": [
