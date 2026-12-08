@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-07T14:48:58Z\"",
+  "updatedAt": "\"2026-12-08T04:02:39Z\"",
   "total": 50,
   "courses": [
     {
@@ -215,13 +215,8 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1309",
       "registrationUrl": null,
       "page": 2,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1309/37c821f826a8a8310af8cca31acf599f"
-        }
-      ]
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "以建築實務分享-專業智能的養成與職場甘苦談",
