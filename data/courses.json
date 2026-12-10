@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-10T06:33:57Z\"",
+  "updatedAt": "\"2026-12-10T23:47:44Z\"",
   "total": 50,
   "courses": [
     {
@@ -32,6 +32,23 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1312",
+      "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
+    {
+      "title": "學術講座-無障礙電梯點字認知",
+      "date": "2027-02-12",
+      "deadline": "2027-02-12",
+      "time": "上午9:30",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1318"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1318",
       "registrationUrl": null,
       "page": 1,
       "credits": 0,
@@ -192,14 +209,9 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1282",
       "registrationUrl": null,
-      "page": 1,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1282/79b4bf191aaedd96cfffc32cf0b36ddd"
-        }
-      ]
+      "page": 2,
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "建築師職業心路歷程分享：從開業到公會服務",
@@ -367,7 +379,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1307",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -537,7 +549,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1296",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -707,7 +719,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1254",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -859,23 +871,6 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1267",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "115年度大東講堂「修.空間」",
-      "date": "2026-05-16",
-      "deadline": "2026-05-16",
-      "time": "下午2：00~5：00",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1252"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1252",
       "registrationUrl": null,
       "page": 5,
       "credits": null,
