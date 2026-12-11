@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-10T23:47:44Z\"",
+  "updatedAt": "\"2026-12-11T14:04:03Z\"",
   "total": 50,
   "courses": [
     {
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "title": "學術講座-未竟之城：從都市認識論到都市動力學——一位都市設計師的反思與實踐(暫定)",
+      "title": "學術講座-未竟之城：從都市認識論到都市動力學——一位都市設計師的反思與實踐",
       "date": "2027-01-08",
       "deadline": "2027-01-08",
       "time": "下午2:00-下午5:00",
@@ -89,13 +89,22 @@
         {
           "label": "細節",
           "url": "https://www.kaa.org.tw/news_class_show.php?b=1313"
+        },
+        {
+          "label": "報名",
+          "url": "https://www.kaa.org.tw/course_apply.php?b=1313&t=course"
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1313",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.kaa.org.tw/course_apply.php?b=1313&t=course",
       "page": 1,
-      "credits": 0,
-      "attachments": []
+      "credits": 20,
+      "attachments": [
+        {
+          "label": "檔案下載",
+          "url": "https://www.kaa.org.tw/download.php?b=advance/1313/674eaeaff9d094827ac20b66a6c4c859"
+        }
+      ]
     },
     {
       "title": "BIM REVIT 小型透天案 圖說實務操作",
