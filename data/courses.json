@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-18T10:57:52Z\"",
+  "updatedAt": "\"2026-12-18T16:40:44Z\"",
   "total": 50,
   "courses": [
     {
@@ -32,6 +32,57 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1312",
+      "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
+    {
+      "title": "暫定鑑定講座",
+      "date": "2027-03-09",
+      "deadline": "2027-03-09",
+      "time": "全日",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1321"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1321",
+      "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
+    {
+      "title": "暫定鑑定講座",
+      "date": "2027-03-03",
+      "deadline": "2027-03-03",
+      "time": "全日",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1320"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1320",
+      "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
+    {
+      "title": "暫定鑑定講座",
+      "date": "2027-02-25",
+      "deadline": "2027-02-25",
+      "time": "全日",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1319"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1319",
       "registrationUrl": null,
       "page": 1,
       "credits": 0,
@@ -158,7 +209,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1311",
       "registrationUrl": null,
-      "page": 1,
+      "page": 2,
       "credits": 20,
       "attachments": [
         {
@@ -180,7 +231,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1281",
       "registrationUrl": null,
-      "page": 1,
+      "page": 2,
       "credits": 0,
       "attachments": []
     },
@@ -197,7 +248,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1280",
       "registrationUrl": null,
-      "page": 1,
+      "page": 2,
       "credits": null,
       "attachments": []
     },
@@ -333,7 +384,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1294",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -350,7 +401,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1310",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -367,7 +418,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1308",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -503,7 +554,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1301",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -520,7 +571,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1286",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -537,7 +588,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1268",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -673,7 +724,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1255",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -690,7 +741,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1272",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -707,7 +758,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1288",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -825,57 +876,6 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1259",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "法益講座-「機水電施工品質及實務管理」",
-      "date": "2026-06-03",
-      "deadline": "2026-06-03",
-      "time": "下午2:00~5:00",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1271"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1271",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "115年度「委託使用執照之審查及竣工查驗作業」業務執行說明:市府第五會議室",
-      "date": "2026-05-20",
-      "deadline": "2026-05-20",
-      "time": "14:30~17:30 (14:00開始報到)",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1257"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1257",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "法益講座-監造單位施工抽查重點及常見缺失",
-      "date": "2026-05-20",
-      "deadline": "2026-05-20",
-      "time": "下午2:00~5:00",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1267"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1267",
       "registrationUrl": null,
       "page": 5,
       "credits": null,
