@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-19T11:49:46Z\"",
+  "updatedAt": "\"2026-12-19T16:39:55Z\"",
   "total": 50,
   "courses": [
     {
@@ -232,7 +232,7 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1281",
       "registrationUrl": null,
       "page": 2,
-      "credits": 0,
+      "credits": null,
       "attachments": []
     },
     {
