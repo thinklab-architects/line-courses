@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-23T13:17:14Z\"",
+  "updatedAt": "\"2026-12-23T19:48:40Z\"",
   "total": 50,
   "courses": [
     {
@@ -210,13 +210,8 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1311",
       "registrationUrl": null,
       "page": 2,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1311/89b8c0062a2add830d5ce61847f154ab"
-        }
-      ]
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "115年度大東講堂「街頭塗鴉與藝術 」(本場無積分)",
