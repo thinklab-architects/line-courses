@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-28T07:49:35Z\"",
+  "updatedAt": "\"2026-12-28T18:42:44Z\"",
   "total": 50,
   "courses": [
     {
@@ -188,13 +188,8 @@
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "registrationUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "page": 1,
-      "credits": 20,
-      "attachments": [
-        {
-          "label": "檔案下載",
-          "url": "https://www.kaa.org.tw/download.php?b=advance/1316/0f49ef5e4f6a0ac92a2153855ffa4d4b"
-        }
-      ]
+      "credits": null,
+      "attachments": []
     },
     {
       "title": "「機水電工程預算書圖審查及注意事項」鑑定實務講座",
