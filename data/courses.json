@@ -1,6 +1,6 @@
 {
   "source": "https://www.kaa.org.tw/news_class_list.php",
-  "updatedAt": "\"2026-12-29T02:13:21Z\"",
+  "updatedAt": "\"2026-12-29T10:32:28Z\"",
   "total": 50,
   "courses": [
     {
@@ -84,6 +84,23 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1319",
       "registrationUrl": null,
+      "page": 1,
+      "credits": 0,
+      "attachments": []
+    },
+    {
+      "title": "建築物公共安全檢查專業檢查人員換證回訓講習(請下載報名簡章)",
+      "date": "2027-02-162027-02-17",
+      "deadline": "2027-02-162027-02-17",
+      "time": "2/16全日、2/17上午",
+      "links": [
+        {
+          "label": "細節",
+          "url": "https://www.kaa.org.tw/news_class_show.php?b=1323"
+        }
+      ],
+      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1323",
+      "registrationUrl": "https://www.kaa.org.tw/news_class_show.php?b=1323",
       "page": 1,
       "credits": 0,
       "attachments": []
@@ -187,7 +204,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
       "registrationUrl": "https://www.kaa.org.tw/news_class_show.php?b=1316",
-      "page": 1,
+      "page": 2,
       "credits": null,
       "attachments": []
     },
@@ -357,7 +374,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1293",
       "registrationUrl": null,
-      "page": 2,
+      "page": 3,
       "credits": null,
       "attachments": []
     },
@@ -527,7 +544,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1305",
       "registrationUrl": null,
-      "page": 3,
+      "page": 4,
       "credits": null,
       "attachments": []
     },
@@ -697,7 +714,7 @@
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1292",
       "registrationUrl": null,
-      "page": 4,
+      "page": 5,
       "credits": null,
       "attachments": []
     },
@@ -849,23 +866,6 @@
         }
       ],
       "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1260",
-      "registrationUrl": null,
-      "page": 5,
-      "credits": null,
-      "attachments": []
-    },
-    {
-      "title": "0801 光電新制解套：5400Pa防漏工法與零出資資本對接實務",
-      "date": "2026-06-05",
-      "deadline": "2026-06-05",
-      "time": "17:10~18:00",
-      "links": [
-        {
-          "label": "細節",
-          "url": "https://www.kaa.org.tw/news_class_show.php?b=1283"
-        }
-      ],
-      "detailUrl": "https://www.kaa.org.tw/news_class_show.php?b=1283",
       "registrationUrl": null,
       "page": 5,
       "credits": null,
